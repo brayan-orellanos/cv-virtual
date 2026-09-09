@@ -9,7 +9,7 @@ export const portfolioData = {
     "linkedin": "https://linkedin.com/in/brayan-alexis-ruiz-gonzalez-085264144",
     "github": "https://github.com/brayan-ruiz1",
     "portfolio": "https://portafolio-1-m1qq.onrender.com",
-    "photo": "https://customer-assets.emergentagent.com/job_74cffd89-0840-4d6e-a5f7-889979f8ca37/artifacts/jp1g4zh7_1732289845170.jpg"
+    "photo": "/foto-perfil.png"
   },
   "profile": {
     "summary": "Desarrollador Full Stack con 4+ años de experiencia en desarrollo de aplicaciones web y soluciones empresariales, con enfoque en backend. Experiencia con PHP, Laravel, CodeIgniter 4, JavaScript, Node.js, React.js y PostgreSQL. Experiencia en desarrollo e integración de APIs REST, bases de datos, optimización de aplicaciones, seguridad web y despliegue de soluciones en producción utilizando AWS y Cloudflare. Experiencia liderando equipos de desarrollo bajo metodologías Agile y Scrum, traduciendo requerimientos de negocio en soluciones técnicas y entregando proyectos de forma autónoma.",
