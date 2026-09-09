@@ -1,13 +1,13 @@
 export const portfolioData = {
   "personal": {
-    "name": "Brayan Alexis Orellanos González",
+    "name": "Brayan Alexis Ruiz Gonzalez",
     "title": "Desarrollador Full Stack | Backend & Desarrollo Web",
     "subtitle": "PHP, Laravel, CodeIgniter 4, Node.js y React.js",
     "location": "Bucaramanga, Santander, Colombia",
     "phone": "+57 300 2416734",
     "email": "brayanx2015@gmail.com",
-    "linkedin": "https://linkedin.com/in/brayan-alexis-orellanos-gonzalez-085264144",
-    "github": "https://github.com/brayan-orellanos",
+    "linkedin": "https://linkedin.com/in/brayan-alexis-ruiz-gonzalez-085264144",
+    "github": "https://github.com/brayan-ruiz1",
     "portfolio": "https://portafolio-1-m1qq.onrender.com",
     "photo": "https://customer-assets.emergentagent.com/job_74cffd89-0840-4d6e-a5f7-889979f8ca37/artifacts/jp1g4zh7_1732289845170.jpg"
   },

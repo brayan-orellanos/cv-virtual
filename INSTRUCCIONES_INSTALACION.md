@@ -1,4 +1,4 @@
-# Portfolio de Brayan Alexis Orellanos González
+# Portfolio de Brayan Alexis Ruiz Gonzalez
 
 ## 🚀 Instrucciones de Instalación
 
@@ -115,4 +115,4 @@ Si tienes algún problema con la instalación, verifica:
 
 ---
 
-Desarrollado con ❤️ por Brayan Alexis Orellanos González
+Desarrollado con ❤️ por Brayan Alexis Ruiz Gonzalez
