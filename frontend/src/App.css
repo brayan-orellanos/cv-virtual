@@ -32,3 +32,32 @@
         transform: rotate(360deg);
     }
 }
+.cv-page {
+    overflow-wrap: anywhere;
+    color-scheme: dark;
+}
+
+.cv-page section[id] {
+    scroll-margin-top: 5rem;
+}
+
+.cv-page .flex > *,
+.cv-page .grid > * {
+    min-width: 0;
+}
+
+.cv-page svg {
+    flex-shrink: 0;
+}
+
+.cv-page h1,
+.cv-page h2,
+.cv-page h3 {
+    text-wrap: balance;
+}
+
+.cv-page a:focus-visible,
+.cv-page button:focus-visible {
+    outline: 2px solid #22d3ee;
+    outline-offset: 4px;
+}

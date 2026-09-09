@@ -4,9 +4,6 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '../co
 import { Badge } from '../components/ui/badge';
 import { Button } from '../components/ui/button';
 import { 
-  Code, 
-  Database, 
-  Server, 
   Mail, 
   Phone, 
   MapPin, 
@@ -29,11 +26,11 @@ const Portfolio = () => {
   useEffect(() => {
     const handleScroll = () => {
       setScrollY(window.scrollY);
-      
+
       // Detect which section is in view
       const sections = ['hero', 'about', 'experience', 'projects', 'skills', 'contact', 'game'];
       const scrollPosition = window.scrollY + 200;
-      
+
       for (const section of sections) {
         const element = document.getElementById(section);
         if (element) {
@@ -45,7 +42,7 @@ const Portfolio = () => {
         }
       }
     };
-    
+
     handleScroll(); // Initial check
     window.addEventListener('scroll', handleScroll);
     return () => window.removeEventListener('scroll', handleScroll);
@@ -59,7 +56,7 @@ const Portfolio = () => {
   };
 
   return (
-    <div className="min-h-screen bg-[#0f0f10] text-white">
+    <div className="cv-page min-h-screen bg-[#0f0f10] text-white">
       {/* Navigation Header */}
       <header className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         scrollY > 50 ? 'bg-[#0f0f10]/95 backdrop-blur-lg border-b border-gray-800' : 'bg-transparent'
@@ -67,6 +64,21 @@ const Portfolio = () => {
         <nav className="container mx-auto px-6 py-4">
           <div className="flex justify-between items-center">
             <div className="text-xl font-bold text-cyan-400">BA.dev</div>
+            <details className="relative md:hidden">
+              <summary className="cursor-pointer rounded-md border border-cyan-500/50 px-4 py-2 text-cyan-300">Menú</summary>
+              <div className="absolute right-0 top-full mt-2 w-56 max-w-[calc(100vw-3rem)] rounded-xl border border-gray-700 bg-[#0f0f10] p-2 shadow-xl">
+                {[
+                  ['about', 'Sobre mí'], ['experience', 'Experiencia'],
+                  ['projects', 'Proyectos'], ['skills', 'Habilidades'],
+                  ['contact', 'Contacto'], ['game', 'Juego']
+                ].map(([id, label]) => (
+                  <button key={id} className="block w-full rounded-md px-4 py-3 text-left hover:bg-cyan-500/10 hover:text-cyan-300" onClick={(event) => {
+                    event.currentTarget.closest('details').open = false;
+                    scrollToSection(id);
+                  }}>{label}</button>
+                ))}
+              </div>
+            </details>
             <div className="hidden md:flex space-x-8">
               <button 
                 onClick={() => scrollToSection('about')} 
@@ -140,7 +152,7 @@ const Portfolio = () => {
       </header>
 
       {/* Hero Section */}
-      <section id="hero" className="min-h-screen flex items-center justify-center relative overflow-hidden pt-20">
+      <section id="hero" className="min-h-screen flex items-center justify-center relative overflow-hidden pt-24 pb-24">
         <div className="absolute inset-0 bg-gradient-to-br from-cyan-900/20 via-transparent to-blue-900/20"></div>
         <div className="container mx-auto px-6 relative z-10">
           <div className="grid md:grid-cols-2 gap-12 items-center">
@@ -148,14 +160,14 @@ const Portfolio = () => {
               <div className="inline-block">
                 <Badge className="bg-cyan-500/20 text-cyan-400 border-cyan-500/50 mb-4">Full Stack Developer</Badge>
               </div>
-              <h1 className="text-5xl md:text-7xl font-bold leading-tight">
-                {portfolioData.personal.name.split(' ')[0]}
+              <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight">
+                {portfolioData.personal.name.split(' ').slice(0, 2).join(' ')}
                 <br />
-                <span className="text-cyan-400">{portfolioData.personal.name.split(' ')[2]}</span>
+                <span className="text-cyan-400">{portfolioData.personal.name.split(' ').slice(2).join(' ')}</span>
               </h1>
               <p className="text-xl md:text-2xl text-gray-300">{portfolioData.personal.title}</p>
               <p className="text-lg text-gray-400">{portfolioData.personal.subtitle}</p>
-              <div className="flex gap-4 pt-4">
+              <div className="flex flex-wrap gap-4 pt-4">
                 <Button onClick={() => scrollToSection('projects')} className="bg-cyan-500 hover:bg-cyan-600 text-black font-semibold">
                   Ver Proyectos
                 </Button>
@@ -163,7 +175,7 @@ const Portfolio = () => {
                   Contactar
                 </Button>
               </div>
-              <div className="flex gap-4 pt-4">
+              <div className="flex flex-wrap gap-4 pt-4">
                 <a href={portfolioData.personal.github} target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-cyan-400 transition-colors">
                   <Github className="w-6 h-6" />
                 </a>
@@ -173,7 +185,7 @@ const Portfolio = () => {
               </div>
             </div>
             <div className="relative">
-              <div className="relative w-80 h-80 mx-auto">
+              <div className="relative w-full max-w-80 aspect-square mx-auto">
                 <div className="absolute inset-0 bg-gradient-to-br from-cyan-500 to-blue-500 rounded-full blur-3xl opacity-20 animate-pulse"></div>
                 <img 
                   src={portfolioData.personal.photo} 
@@ -192,12 +204,12 @@ const Portfolio = () => {
       {/* About Section */}
       <section id="about" className="py-20 bg-[#1a1c1b]">
         <div className="container mx-auto px-6">
-          <h2 className="text-4xl md:text-5xl font-bold mb-12 text-center">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-12 text-center">
             Sobre <span className="text-cyan-400">Mí</span>
           </h2>
           <div className="max-w-4xl mx-auto">
             <Card className="bg-[#0f0f10] border-gray-800">
-              <CardContent className="p-8">
+              <CardContent className="p-5 sm:p-8">
                 <p className="text-lg text-gray-300 leading-relaxed mb-6">
                   {portfolioData.profile.summary}
                 </p>
@@ -213,15 +225,30 @@ const Portfolio = () => {
             </Card>
 
             <Card className="bg-[#0f0f10] border-gray-800 mt-6">
-              <CardContent className="p-8">
+              <CardHeader><CardTitle className="text-2xl leading-snug">Logros principales</CardTitle></CardHeader>
+              <CardContent>
+                <ul className="space-y-4 text-gray-300">
+                  {portfolioData.achievements.map((achievement) => (
+                    <li key={achievement} className="flex items-start gap-3"><TrendingUp className="w-5 h-5 shrink-0 text-cyan-400 mt-1" /><span>{achievement}</span></li>
+                  ))}
+                </ul>
+              </CardContent>
+            </Card>
+
+            <Card className="bg-[#0f0f10] border-gray-800 mt-6">
+              <CardContent className="p-5 sm:p-8">
                 <div className="flex items-center gap-3 mb-4">
                   <GraduationCap className="w-6 h-6 text-cyan-400" />
                   <h3 className="text-2xl font-bold">Educación</h3>
                 </div>
-                <div className="space-y-2">
-                  <p className="text-xl text-cyan-400">{portfolioData.education.degree}</p>
-                  <p className="text-gray-300">{portfolioData.education.institution}</p>
-                  <p className="text-gray-400">{portfolioData.education.period}</p>
+                <div className="space-y-6">
+                  {portfolioData.education.map((education) => (
+                    <div key={education.degree} className="space-y-2">
+                      <h4 className="text-xl text-cyan-400">{education.degree}</h4>
+                      <p className="text-gray-300">{education.institution}</p>
+                      <p className="text-gray-400">{education.period}</p>
+                    </div>
+                  ))}
                 </div>
               </CardContent>
             </Card>
@@ -232,22 +259,22 @@ const Portfolio = () => {
       {/* Experience Section */}
       <section id="experience" className="py-20">
         <div className="container mx-auto px-6">
-          <h2 className="text-4xl md:text-5xl font-bold mb-12 text-center">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-12 text-center">
             Experiencia <span className="text-cyan-400">Profesional</span>
           </h2>
           <div className="max-w-4xl mx-auto space-y-8">
             {portfolioData.experience.map((exp, index) => (
               <Card key={exp.id} className="bg-[#1a1c1b] border-gray-800 hover:border-cyan-500/50 transition-all duration-300">
                 <CardHeader>
-                  <div className="flex items-start justify-between">
-                    <div className="flex items-start gap-4">
-                      <div className="p-3 bg-cyan-500/10 rounded-lg">
+                  <div className="flex flex-col sm:flex-row items-start justify-between gap-4">
+                    <div className="flex min-w-0 items-start gap-3 sm:gap-4">
+                      <div className="shrink-0 p-2 sm:p-3 bg-cyan-500/10 rounded-lg">
                         <Briefcase className="w-6 h-6 text-cyan-400" />
                       </div>
                       <div>
-                        <CardTitle className="text-2xl mb-2">{exp.position}</CardTitle>
+                        <CardTitle className="text-xl sm:text-2xl leading-snug mb-2">{exp.position}</CardTitle>
                         <CardDescription className="text-lg text-cyan-400">{exp.company}</CardDescription>
-                        <p className="text-gray-400 mt-1">{exp.period}</p>
+
                       </div>
                     </div>
                     {exp.featured && (
@@ -274,15 +301,15 @@ const Portfolio = () => {
       {/* Projects Section - Continued in next file part */}
       <section id="projects" className="py-20 bg-[#1a1c1b]">
         <div className="container mx-auto px-6">
-          <h2 className="text-4xl md:text-5xl font-bold mb-12 text-center">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-12 text-center">
             Proyectos <span className="text-cyan-400">Destacados</span>
           </h2>
           <div className="grid md:grid-cols-2 gap-6 max-w-6xl mx-auto">
             {portfolioData.projects.map((project) => (
-              <Card key={project.id} className="bg-[#0f0f10] border-gray-800 hover:border-cyan-500/50 transition-all duration-300 hover:transform hover:scale-105">
+              <Card key={project.id} className="bg-[#0f0f10] border-gray-800 hover:border-cyan-500/50 transition-all duration-300 hover:shadow-lg">
                 <CardHeader>
                   <CardTitle className="text-xl">{project.name}</CardTitle>
-                  <CardDescription className="text-sm text-gray-400">{project.company}</CardDescription>
+                  {project.company && <CardDescription className="text-sm text-gray-400">{project.company}</CardDescription>}
                 </CardHeader>
                 <CardContent>
                   <p className="text-gray-300 mb-4">{project.description}</p>
@@ -311,98 +338,43 @@ const Portfolio = () => {
       {/* Skills Section - Part 1 */}
       <section id="skills" className="py-20">
         <div className="container mx-auto px-6">
-          <h2 className="text-4xl md:text-5xl font-bold mb-12 text-center">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-12 text-center">
             Habilidades <span className="text-cyan-400">Técnicas</span>
           </h2>
-          <div className="max-w-6xl mx-auto grid md:grid-cols-3 gap-8">
-            {/* Backend Skills */}
-            <Card className="bg-[#1a1c1b] border-gray-800">
-              <CardHeader>
-                <div className="flex items-center gap-3 mb-2">
-                  <Server className="w-6 h-6 text-cyan-400" />
-                  <CardTitle>Backend</CardTitle>
-                </div>
-              </CardHeader>
-              <CardContent>
-                <div className="space-y-4">
-                  {portfolioData.skills.backend.map((skill) => (
-                    <div key={skill.name}>
-                      <div className="flex justify-between mb-2">
-                        <span className="text-sm text-gray-300">{skill.name}</span>
-                        <span className="text-sm text-cyan-400">{skill.level}%</span>
-                      </div>
-                      <div className="w-full bg-gray-800 rounded-full h-2">
-                        <div 
-                          className="bg-cyan-500 h-2 rounded-full transition-all duration-1000"
-                          style={{ width: `${skill.level}%` }}
-                        ></div>
-                      </div>
-                    </div>
-                  ))}
-                </div>
-              </CardContent>
-            </Card>
+          <div className="max-w-6xl mx-auto grid md:grid-cols-2 xl:grid-cols-3 gap-6">
+            {portfolioData.skills.map((group) => (
+              <Card key={group.category} className="bg-[#1a1c1b] border-gray-800">
+                <CardHeader><CardTitle className="text-xl leading-snug">{group.category}</CardTitle></CardHeader>
+                <CardContent>
+                  <ul className="flex flex-wrap gap-2">
+                    {group.items.map((skill) => (
+                      <li key={skill}><Badge variant="outline" className="border-cyan-500/30 text-cyan-300 text-sm">{skill}</Badge></li>
+                    ))}
+                  </ul>
+                </CardContent>
+              </Card>
+            ))}
+          </div>
 
-            {/* Frontend Skills */}
-            <Card className="bg-[#1a1c1b] border-gray-800">
-              <CardHeader>
-                <div className="flex items-center gap-3 mb-2">
-                  <Code className="w-6 h-6 text-cyan-400" />
-                  <CardTitle>Frontend</CardTitle>
-                </div>
-              </CardHeader>
-              <CardContent>
-                <div className="space-y-4">
-                  {portfolioData.skills.frontend.map((skill) => (
-                    <div key={skill.name}>
-                      <div className="flex justify-between mb-2">
-                        <span className="text-sm text-gray-300">{skill.name}</span>
-                        <span className="text-sm text-cyan-400">{skill.level}%</span>
-                      </div>
-                      <div className="w-full bg-gray-800 rounded-full h-2">
-                        <div 
-                          className="bg-cyan-500 h-2 rounded-full transition-all duration-1000"
-                          style={{ width: `${skill.level}%` }}
-                        ></div>
-                      </div>
-                    </div>
-                  ))}
-                </div>
-              </CardContent>
-            </Card>
-
-            {/* Tools Skills */}
-            <Card className="bg-[#1a1c1b] border-gray-800">
-              <CardHeader>
-                <div className="flex items-center gap-3 mb-2">
-                  <Database className="w-6 h-6 text-cyan-400" />
-                  <CardTitle>Herramientas</CardTitle>
-                </div>
-              </CardHeader>
-              <CardContent>
-                <div className="space-y-4">
-                  {portfolioData.skills.tools.map((skill) => (
-                    <div key={skill.name}>
-                      <div className="flex justify-between mb-2">
-                        <span className="text-sm text-gray-300">{skill.name}</span>
-                        <span className="text-sm text-cyan-400">{skill.level}%</span>
-                      </div>
-                      <div className="w-full bg-gray-800 rounded-full h-2">
-                        <div 
-                          className="bg-cyan-500 h-2 rounded-full transition-all duration-1000"
-                          style={{ width: `${skill.level}%` }}
-                        ></div>
-                      </div>
-                    </div>
-                  ))}
-                </div>
-              </CardContent>
-            </Card>
+          <div className="max-w-6xl mx-auto grid lg:grid-cols-2 gap-6 mt-8">
+            {[
+              { title: 'Conocimientos adicionales', items: portfolioData.additionalKnowledge },
+              { title: 'Gestión de proyectos y liderazgo', items: portfolioData.leadership }
+            ].map((group) => (
+              <Card key={group.title} className="bg-[#1a1c1b] border-gray-800">
+                <CardHeader><CardTitle className="text-xl leading-snug">{group.title}</CardTitle></CardHeader>
+                <CardContent>
+                  <ul className="space-y-3 text-gray-300">
+                    {group.items.map((item) => <li key={item} className="flex items-start gap-3"><span className="text-cyan-400">▸</span><span>{item}</span></li>)}
+                  </ul>
+                </CardContent>
+              </Card>
+            ))}
           </div>
 
           {/* Certifications */}
           <div className="max-w-4xl mx-auto mt-16">
-            <h3 className="text-3xl font-bold mb-8 text-center flex items-center justify-center gap-3">
+            <h3 className="text-2xl sm:text-3xl font-bold mb-8 text-center flex flex-wrap items-center justify-center gap-3">
               <Award className="w-8 h-8 text-cyan-400" />
               Certificaciones
             </h3>
@@ -413,8 +385,8 @@ const Portfolio = () => {
                     <Award className="w-6 h-6 text-cyan-400 flex-shrink-0 mt-1" />
                     <div>
                       <h4 className="font-semibold text-gray-200 mb-1">{cert.name}</h4>
-                      <p className="text-sm text-gray-400">{cert.issuer}</p>
-                      <p className="text-sm text-cyan-400 mt-1">{cert.year}</p>
+                      {cert.issuer && <p className="text-sm text-gray-400">{cert.issuer}</p>}
+
                     </div>
                   </CardContent>
                 </Card>
@@ -427,12 +399,12 @@ const Portfolio = () => {
       {/* Contact Section */}
       <section id="contact" className="py-20 bg-[#1a1c1b]">
         <div className="container mx-auto px-6">
-          <h2 className="text-4xl md:text-5xl font-bold mb-12 text-center">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-12 text-center">
             Contáctame
           </h2>
           <div className="max-w-4xl mx-auto">
             <Card className="bg-[#0f0f10] border-gray-800">
-              <CardContent className="p-8">
+              <CardContent className="p-5 sm:p-8">
                 <div className="grid md:grid-cols-2 gap-8">
                   <div className="space-y-6">
                     <div className="flex items-center gap-4 p-4 bg-cyan-500/5 rounded-lg border border-cyan-500/20">
@@ -481,7 +453,7 @@ const Portfolio = () => {
                     <div className="flex items-center gap-4 p-4 bg-cyan-500/5 rounded-lg border border-cyan-500/20">
                       <ExternalLink className="w-6 h-6 text-cyan-400" />
                       <div>
-                        <p className="text-sm text-gray-400">Portfolio Anterior</p>
+                        <p className="text-sm text-gray-400">Portafolio</p>
                         <a href={portfolioData.personal.portfolio} target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:underline flex items-center gap-1">
                           Ver sitio <ExternalLink className="w-3 h-3" />
                         </a>
@@ -498,7 +470,7 @@ const Portfolio = () => {
       {/* Space Game Section */}
       <section id="game" className="py-20">
         <div className="container mx-auto px-6">
-          <h2 className="text-4xl md:text-5xl font-bold mb-8 text-center flex items-center justify-center gap-3">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-8 text-center flex flex-wrap items-center justify-center gap-3">
             <Rocket className="w-10 h-10 text-cyan-400" />
             Mini Juego: <span className="text-cyan-400">Space Shooter</span>
           </h2>
@@ -512,7 +484,7 @@ const Portfolio = () => {
         <div className="container mx-auto px-6">
           <div className="flex flex-col md:flex-row justify-between items-center">
             <div className="text-gray-400 mb-4 md:mb-0">
-              © 2024 {portfolioData.personal.name}. Todos los derechos reservados.
+              © {new Date().getFullYear()} {portfolioData.personal.name}. Todos los derechos reservados.
             </div>
             <div className="flex gap-6">
               <a href={portfolioData.personal.github} target="_blank" rel="noopener noreferrer" className="text-gray-400 hover:text-cyan-400 transition-colors">

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Brayan Alexis Orellanos González</title>
+  <defs>
+    <linearGradient id="brand" x1="10" y1="16" x2="54" y2="48" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#60a5fa" />
+      <stop offset="1" stop-color="#22d3ee" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="#0f172a" />
+  <g fill="none" stroke="url(#brand)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M13 46V18h8a7 7 0 0 1 0 14h-8m8 0a7 7 0 0 1 0 14h-8" />
+    <path d="M37 46V18h8a7 7 0 0 1 0 14h-8m8 0 8 14" />
+  </g>
+</svg>

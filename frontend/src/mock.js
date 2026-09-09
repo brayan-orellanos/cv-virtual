@@ -1,182 +1,226 @@
 export const portfolioData = {
-  personal: {
-    name: "Brayan Alexis Orellanos González",
-    title: "Ingeniero Informático | Desarrollador Full Stack",
-    subtitle: "Backend & APIs Specialist",
-    location: "Bucaramanga, Colombia",
-    phone: "+57 300 2416734",
-    email: "brayanx2015@gmail.com",
-    linkedin: "https://linkedin.com/in/brayan-alexis-orellanos-gonzalez-085264144",
-    github: "https://github.com/brayan-orellanos",
-    portfolio: "https://portafolio-dql0.onrender.com/",
-    photo: "https://customer-assets.emergentagent.com/job_74cffd89-0840-4d6e-a5f7-889979f8ca37/artifacts/jp1g4zh7_1732289845170.jpg"
+  "personal": {
+    "name": "Brayan Alexis Orellanos González",
+    "title": "Desarrollador Full Stack | Backend & Desarrollo Web",
+    "subtitle": "PHP, Laravel, CodeIgniter 4, Node.js y React.js",
+    "location": "Bucaramanga, Santander, Colombia",
+    "phone": "+57 300 2416734",
+    "email": "brayanx2015@gmail.com",
+    "linkedin": "https://linkedin.com/in/brayan-alexis-orellanos-gonzalez-085264144",
+    "github": "https://github.com/brayan-orellanos",
+    "portfolio": "https://portafolio-1-m1qq.onrender.com",
+    "photo": "https://customer-assets.emergentagent.com/job_74cffd89-0840-4d6e-a5f7-889979f8ca37/artifacts/jp1g4zh7_1732289845170.jpg"
   },
-  
-  profile: {
-    summary: "Ingeniero Informático y Desarrollador Full Stack con más de cuatro años de experiencia construyendo aplicaciones web en producción, con enfoque en backend, integración de APIs y estabilidad operativa. Experiencia sólida en PHP (CodeIgniter), Node.js, React y bases de datos PostgreSQL y MySQL. Liderazgo de equipos pequeños bajo metodologías ágiles, implementación de integraciones con pasarelas de pago y aplicación de buenas prácticas de seguridad basadas en OWASP.",
-    highlights: [
+  "profile": {
+    "summary": "Desarrollador Full Stack con 4+ años de experiencia en desarrollo de aplicaciones web y soluciones empresariales, con enfoque en backend. Experiencia con PHP, Laravel, CodeIgniter 4, JavaScript, Node.js, React.js y PostgreSQL. Experiencia en desarrollo e integración de APIs REST, bases de datos, optimización de aplicaciones, seguridad web y despliegue de soluciones en producción utilizando AWS y Cloudflare. Experiencia liderando equipos de desarrollo bajo metodologías Agile y Scrum, traduciendo requerimientos de negocio en soluciones técnicas y entregando proyectos de forma autónoma.",
+    "highlights": [
       "4+ años de experiencia en desarrollo Full Stack",
-      "Liderazgo de equipos bajo metodologías Scrum",
-      "Especialización en APIs REST e integraciones",
-      "Sistemas en producción con miles de usuarios"
+      "Liderazgo de equipos de hasta 3 desarrolladores",
+      "Desarrollo e integración de APIs REST",
+      "Despliegues en producción con AWS y Cloudflare"
     ]
   },
-
-  experience: [
+  "experience": [
     {
-      id: 1,
-      company: "CONECTERA.CO",
-      position: "Desarrollador Full Stack & Líder de Proyecto",
-      period: "2020 - Presente",
-      responsibilities: [
-        "Lideré un equipo de tres desarrolladores bajo Scrum, mejorando en 25% la eficiencia del ciclo de desarrollo",
-        "Diseñé e implementé APIs REST e integraciones con pasarelas de pago y servicios externos",
-        "Desarrollé aplicaciones web con PHP (CodeIgniter), Node.js y React",
-        "Administré bases de datos MySQL y PostgreSQL, optimizando consultas y estructura de datos",
-        "Implementé controles de seguridad alineados a OWASP Top 10",
-        "Automaticé procesos operativos, reduciendo tiempos de ejecución en aproximadamente 40%"
+      "id": 1,
+      "company": "CONECTERA.CO",
+      "position": "Desarrollador Full Stack & Líder de Proyecto",
+      "responsibilities": [
+        "Lideré un equipo de 3 desarrolladores utilizando Scrum y metodologías Agile, aumentando la eficiencia del desarrollo en 25%.",
+        "Diseñé y desarrollé soluciones web Full Stack con énfasis en backend, integrando APIs y servicios externos.",
+        "Desarrollé aplicaciones utilizando PHP, CodeIgniter y JavaScript, trabajando sobre sistemas existentes y nuevos desarrollos.",
+        "Trabajé con PostgreSQL y MySQL en aplicaciones de producción, incluyendo consultas, gestión y optimización de datos.",
+        "Implementé integraciones con APIs y pasarelas de pago para soluciones empresariales.",
+        "Realicé despliegue y configuración de aplicaciones en entornos de producción utilizando servicios AWS y Cloudflare.",
+        "Implementé prácticas de seguridad basadas en OWASP Top 10 para proteger aplicaciones y datos.",
+        "Traduje requerimientos de negocio en soluciones técnicas y optimicé procesos, logrando mejoras de hasta 40%.",
+        "Proyecto RunningLife: desarrollé un sistema de registro y pagos utilizando Node.js, React.js y PostgreSQL."
       ],
-      featured: true
+      "featured": true
     },
     {
-      id: 2,
-      company: "ECOYUMA",
-      position: "Desarrollador Full Stack",
-      period: "2019 - 2020",
-      responsibilities: [
-        "Rediseño del portal de ventas, mejorando la experiencia de usuario",
-        "Optimización de rendimiento y estabilidad en producción",
-        "Modernización del panel administrativo y flujos internos"
+      "id": 2,
+      "company": "ECOYUMA",
+      "position": "Desarrollador Full Stack",
+      "responsibilities": [
+        "Rediseñé la interfaz de usuario del portal de ventas, mejorando la experiencia e interacción de los usuarios.",
+        "Realicé pruebas, correcciones y optimización de aplicaciones para mejorar su estabilidad en producción.",
+        "Contribuí a la modernización de la interfaz administrativa y mejora de procesos internos."
       ],
-      featured: false
+      "featured": false
     },
     {
-      id: 3,
-      company: "HILLCONECT",
-      position: "Desarrollador Web",
-      period: "2018 - 2019",
-      responsibilities: [
-        "Desarrollo de sitio web corporativo en WordPress",
-        "Módulo de gestión de usuarios en PHP y JavaScript",
-        "Soporte técnico y mantenimiento evolutivo"
+      "id": 3,
+      "company": "HILLCONECT",
+      "position": "Desarrollador Web",
+      "responsibilities": [
+        "Desarrollé un sitio web corporativo utilizando WordPress.",
+        "Desarrollé un módulo de gestión de usuarios utilizando PHP y JavaScript."
       ],
-      featured: false
+      "featured": false
     }
   ],
-
-  projects: [
+  "projects": [
     {
-      id: 1,
-      name: "Sistema RunningLife",
-      description: "Sistema de registro de usuarios y procesamiento de pagos para eventos deportivos",
-      technologies: ["Node.js", "React", "PostgreSQL", "APIs REST"],
-      highlights: [
-        "Integración con pasarelas de pago",
-        "Gestión de usuarios y eventos",
-        "Panel administrativo completo"
+      "id": 1,
+      "name": "RunningLife",
+      "description": "Sistema de registro y pagos desarrollado para RunningLife.",
+      "technologies": [
+        "Node.js",
+        "React.js",
+        "PostgreSQL"
       ],
-      company: "CONECTERA.CO"
+      "highlights": [
+        "Registro de participantes",
+        "Integración de pagos"
+      ],
+      "company": "CONECTERA.CO"
     },
     {
-      id: 2,
-      name: "Sistema de Firma Electrónica - Banco Agrario",
-      description: "Implementación de sistema de firma electrónica bajo requerimientos normativos bancarios",
-      technologies: ["PHP", "CodeIgniter", "MySQL", "Seguridad OWASP"],
-      highlights: [
-        "Cumplimiento normativo bancario",
-        "Seguridad avanzada",
-        "Integración con sistemas legacy"
-      ],
-      company: "CONECTERA.CO"
+      "id": 2,
+      "name": "Firma electrónica — Banco Agrario",
+      "description": "Lideré el desarrollo de un sistema de firma electrónica implementado en Banco Agrario.",
+      "technologies": [],
+      "highlights": [
+        "Seguridad en transacciones digitales",
+        "Cumplimiento de requerimientos del proyecto"
+      ]
     },
     {
-      id: 3,
-      name: "CRM Corporativo",
-      description: "Desarrollo de módulos para CRM utilizado por más de 4,000 empleados",
-      technologies: ["PHP", "JavaScript", "MySQL", "Bootstrap"],
-      highlights: [
-        "4,000+ usuarios activos",
-        "Módulos de gestión empresarial",
-        "Alta disponibilidad y rendimiento"
-      ],
-      company: "CONECTERA.CO"
+      "id": 3,
+      "name": "CRM corporativo",
+      "description": "Contribuí al desarrollo y optimización de un CRM utilizado por más de 4.000 empleados.",
+      "technologies": [],
+      "highlights": [
+        "Desarrollo y optimización de funcionalidades",
+        "Solución empresarial para más de 4.000 empleados"
+      ]
     },
     {
-      id: 4,
-      name: "Sistema de Inventarios Optimizado",
-      description: "Optimización de procesos en sistema de inventarios, reduciendo tareas manuales",
-      technologies: ["PHP", "CodeIgniter", "PostgreSQL"],
-      highlights: [
-        "40% reducción en tareas manuales",
-        "Automatización de procesos",
-        "Mejora en interfaces administrativas"
-      ],
-      company: "CONECTERA.CO"
+      "id": 4,
+      "name": "Sistema de inventarios",
+      "description": "Participé en el desarrollo de un sistema de inventarios que redujo tareas manuales en aproximadamente 40%.",
+      "technologies": [],
+      "highlights": [
+        "Reducción de tareas manuales",
+        "Mejora de procesos internos"
+      ]
     }
   ],
-
-  skills: {
-    backend: [
-      { name: "PHP (CodeIgniter)", level: 90 },
-      { name: "Node.js", level: 85 },
-      { name: "APIs REST", level: 90 },
-      { name: "PostgreSQL", level: 85 },
-      { name: "MySQL", level: 85 }
-    ],
-    frontend: [
-      { name: "React", level: 80 },
-      { name: "HTML5/CSS3", level: 90 },
-      { name: "JavaScript", level: 85 },
-      { name: "Bootstrap", level: 85 },
-      { name: "jQuery", level: 75 }
-    ],
-    tools: [
-      { name: "Git", level: 85 },
-      { name: "Scrum/Agile", level: 80 },
-      { name: "OWASP Security", level: 75 },
-      { name: "WordPress", level: 70 }
-    ]
-  },
-
-  certifications: [
+  "skills": [
     {
-      name: "Scrum Fundamentals Certified",
-      issuer: "SCRUMstudy",
-      year: "2023"
+      "category": "Backend",
+      "items": [
+        "PHP",
+        "Laravel",
+        "CodeIgniter 4",
+        "Node.js",
+        "APIs REST",
+        "Desarrollo del lado del servidor"
+      ]
     },
     {
-      name: "Cybersecurity Fundamentals",
-      issuer: "Online Certification",
-      year: "2023"
+      "category": "Frontend",
+      "items": [
+        "JavaScript ES6+",
+        "React.js",
+        "HTML5",
+        "CSS3",
+        "Bootstrap",
+        "jQuery",
+        "Diseño responsivo"
+      ]
     },
     {
-      name: "JavaScript Essential",
-      issuer: "Online Certification",
-      year: "2022"
+      "category": "Bases de datos",
+      "items": [
+        "PostgreSQL",
+        "MySQL",
+        "Gestión y optimización de consultas"
+      ]
     },
     {
-      name: "Python Essential",
-      issuer: "Online Certification",
-      year: "2022"
+      "category": "Cloud & Infraestructura",
+      "items": [
+        "AWS",
+        "EC2",
+        "Cloudflare",
+        "Despliegue de aplicaciones en producción"
+      ]
     },
     {
-      name: "Fundamentos del Desarrollo Web",
-      issuer: "Online Certification",
-      year: "2021"
+      "category": "Herramientas",
+      "items": [
+        "Git",
+        "GitHub",
+        "GitLab",
+        "Jira",
+        "Control de versiones"
+      ]
+    },
+    {
+      "category": "Metodologías",
+      "items": [
+        "Scrum",
+        "Agile",
+        "Kanban",
+        "TDD"
+      ]
+    },
+    {
+      "category": "Seguridad",
+      "items": [
+        "OWASP Top 10",
+        "Seguridad web"
+      ]
     }
   ],
-
-  education: {
-    degree: "Ingeniería Informática",
-    institution: "Instituto Universitario de la Paz (UNIPAZ)",
-    period: "2016 - 2021",
-    location: "Bucaramanga, Colombia"
-  },
-
-  achievements: [
-    "Implementación de sistema de firma electrónica para el Banco Agrario bajo requerimientos normativos",
-    "Desarrollo de módulos para CRM usado por más de 4,000 empleados",
-    "Optimización de procesos en sistema de inventarios, reduciendo tareas manuales en 40%",
-    "Mejora de 25% en eficiencia del ciclo de desarrollo mediante liderazgo Scrum"
+  "certifications": [
+    {
+      "name": "Scrum Fundamentals Certified",
+      "issuer": "SCRUM Study"
+    },
+    {
+      "name": "Cybersecurity Fundamentals"
+    },
+    {
+      "name": "JavaScript Essential"
+    },
+    {
+      "name": "Python Essential"
+    },
+    {
+      "name": "Fundamentos del Desarrollo Web"
+    }
+  ],
+  "education": [
+    {
+      "degree": "Ingeniería Informática",
+      "institution": "Instituto Universitario de la Paz (Unipaz)",
+      "period": "2016 - 2021"
+    },
+    {
+      "degree": "Certificación Inglés Nivel B1",
+      "institution": "HEIIU",
+      "period": "2022"
+    }
+  ],
+  "achievements": [
+    "Lideré el desarrollo de un sistema de firma electrónica implementado en Banco Agrario, garantizando seguridad en transacciones digitales y cumplimiento de requerimientos del proyecto.",
+    "Contribuí al desarrollo y optimización de un CRM utilizado por más de 4.000 empleados.",
+    "Participé en el desarrollo de un sistema de inventarios que redujo tareas manuales en aproximadamente 40%.",
+    "Modernicé interfaces administrativas y procesos web para mejorar la experiencia de usuario."
+  ],
+  "additionalKnowledge": [
+    "Conocimientos prácticos en Laravel y desarrollo de aplicaciones web basadas en PHP.",
+    "Experiencia con arquitecturas Full Stack y separación de responsabilidades entre frontend y backend.",
+    "Experiencia con integración de servicios externos, APIs REST y pasarelas de pago.",
+    "Experiencia práctica en despliegue y administración básica de aplicaciones mediante AWS y Cloudflare."
+  ],
+  "leadership": [
+    "Liderazgo de equipos: dirigí equipos de hasta 3 desarrolladores bajo metodologías Agile y Scrum.",
+    "Autonomía: gestión de ciclos de desarrollo, entregables y solución de problemas técnicos en producción.",
+    "Comunicación: interacción con stakeholders y traducción de requerimientos de negocio a soluciones técnicas.",
+    "Resolución de problemas: análisis y solución de desafíos técnicos en aplicaciones y sistemas existentes."
   ]
 };

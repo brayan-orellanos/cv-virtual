@@ -325,21 +325,21 @@ const SpaceGame = () => {
   return (
     <div className="flex flex-col items-center">
       <Card className="bg-[#1a1c1b] border-gray-800 max-w-3xl w-full">
-        <CardContent className="p-6">
+        <CardContent className="p-3 sm:p-6">
           <div className="relative">
             <canvas
               ref={canvasRef}
               width={800}
               height={600}
-              className="border-2 border-cyan-500/30 rounded-lg w-full max-w-full"
+              className="block border-2 border-cyan-500/30 rounded-lg w-full max-w-full h-auto"
               style={{ maxHeight: '600px' }}
             />
             
             {gameState === 'ready' && (
               <div className="absolute inset-0 flex items-center justify-center bg-black/80 rounded-lg">
-                <div className="text-center space-y-6">
-                  <h3 className="text-4xl font-bold text-cyan-400">Space Shooter</h3>
-                  <div className="text-gray-300 space-y-2">
+                <div className="text-center p-2 space-y-2 sm:space-y-6">
+                  <h3 className="text-xl sm:text-4xl font-bold text-cyan-400">Space Shooter</h3>
+                  <div className="text-xs sm:text-base text-gray-300 space-y-1 sm:space-y-2">
                     <p>Usa ← → para moverte</p>
                     <p>Presiona ESPACIO para disparar</p>
                   </div>
@@ -355,16 +355,16 @@ const SpaceGame = () => {
 
             {gameState === 'gameOver' && (
               <div className="absolute inset-0 flex items-center justify-center bg-black/80 rounded-lg">
-                <div className="text-center space-y-6">
-                  <h3 className="text-4xl font-bold text-red-500">Game Over</h3>
-                  <p className="text-2xl text-cyan-400">Score: {score}</p>
+                <div className="text-center p-2 space-y-2 sm:space-y-6">
+                  <h3 className="text-xl sm:text-4xl font-bold text-red-500">Game Over</h3>
+                  <p className="text-lg sm:text-2xl text-cyan-400">Score: {score}</p>
                   {score === highScore && score > 0 && (
                     <p className="text-yellow-400 text-xl">¡Nuevo High Score!</p>
                   )}
                   {highScore > 0 && score !== highScore && (
                     <p className="text-gray-400">High Score: {highScore}</p>
                   )}
-                  <div className="flex gap-4 justify-center">
+                  <div className="flex flex-wrap gap-2 sm:gap-4 justify-center">
                     <Button onClick={startGame} className="bg-cyan-500 hover:bg-cyan-600 text-black font-semibold">
                       Jugar de Nuevo
                     </Button>
@@ -377,7 +377,7 @@ const SpaceGame = () => {
             )}
           </div>
 
-          <div className="mt-4 flex justify-between items-center text-sm text-gray-400">
+          <div className="mt-4 flex flex-wrap gap-2 justify-between items-center text-sm text-gray-400">
             <div>Puntuación Actual: <span className="text-cyan-400 font-semibold">{score}</span></div>
             <div>High Score: <span className="text-yellow-400 font-semibold">{highScore}</span></div>
           </div>
